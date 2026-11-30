@@ -1,0 +1,2 @@
+﻿layer,comparison,rho,kendall,top10_retained,mean_shift,max_shift,shift_over_official_absmed,sign_flip_rate
+connectivity,A(标准) vs B(SCTransform),0.7733,0.5807,5/204,0.00451,0.01505,0.406,0.211

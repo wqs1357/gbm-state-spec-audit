@@ -1,0 +1,17 @@
+level,n_dropped,term,full,mean_loo,loo_min,loo_max,max_abs_dev,sign_stable
+donor,10,intercept,2.9737,3.0619,2.4941,3.8555,0.8817,True
+donor,10,scale_bg,1.0488,1.1345,0.6512,2.1317,1.0829,True
+donor,10,bg_genes,2.0688,2.0526,1.8196,2.1649,0.2492,True
+donor,10,cc_none,-0.5237,-0.4914,-0.6797,-0.3698,0.156,True
+donor,10,scale*bg,0.4638,0.4427,0.2386,0.9356,0.4719,True
+donor,10,scale*cc,-0.3488,-0.3159,-0.4482,-0.1944,0.1544,True
+donor,10,bg*cc,-0.3238,-0.3471,-0.5493,-0.2719,0.2255,True
+donor,10,scale*bg*cc,0.1712,0.1459,-0.036,0.4155,0.2442,False
+specimen,43,intercept,2.9737,2.9798,2.8118,3.2595,0.2857,True
+specimen,43,scale_bg,1.0488,1.0563,0.9027,1.3558,0.3071,True
+specimen,43,bg_genes,2.0688,2.0715,1.9774,2.1379,0.0913,True
+specimen,43,cc_none,-0.5237,-0.5213,-0.5792,-0.4701,0.0555,True
+specimen,43,scale*bg,0.4638,0.4658,0.3851,0.6011,0.1373,True
+specimen,43,scale*cc,-0.3488,-0.3461,-0.3854,-0.3021,0.0467,True
+specimen,43,bg*cc,-0.3238,-0.3245,-0.3912,-0.2802,0.0674,True
+specimen,43,scale*bg*cc,0.1712,0.1686,0.1313,0.2532,0.0819,True

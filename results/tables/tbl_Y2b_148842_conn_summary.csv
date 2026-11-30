@@ -1,0 +1,5 @@
+"tag","name","abs_median","mean","neg_share"
+"global_all_regress","F 全局scale",0.01887,0.0056,0.4118
+"sample_all_regress","G 分样本scale",0.01704,0.00554,0.3873
+"global_detected_regress","H 仅检出基因背景",0.01853,0.00541,0.4118
+"global_all_none","I 无细胞周期回归",0.02123,0.00509,0.4118

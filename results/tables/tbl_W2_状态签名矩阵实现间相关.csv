@@ -1,0 +1,8 @@
+﻿,dataset,A 标准(LogNorm+CC回归+全局scale),B SCTransform(+CC回归),C 全局scale,D 分患者scale,E 仅肿瘤scale,F 全局scale,G 分样本scale
+A 标准(LogNorm+CC回归+全局scale),GSE231489,1.0,0.9635,,,,,
+B SCTransform(+CC回归),GSE231489,0.9635,1.0,,,,,
+C 全局scale,GSE229779,,,1.0,0.9887,0.9983,,
+D 分患者scale,GSE229779,,,0.9887,1.0,0.9861,,
+E 仅肿瘤scale,GSE229779,,,0.9983,0.9861,1.0,,
+F 全局scale,GSE148842,,,,,,1.0,0.9513
+G 分样本scale,GSE148842,,,,,,0.9513,1.0

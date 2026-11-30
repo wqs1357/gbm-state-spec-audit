@@ -1,0 +1,4 @@
+﻿method,flip_rate,spearman,flip_at_low_margin,flip_at_high_margin
+AUCell,0.1087,-0.3268,0.3348,0.0033
+ssGSEA,0.124,-0.3901,0.3634,0.0
+GSVA,0.5027,-0.1284,0.5718,0.2978

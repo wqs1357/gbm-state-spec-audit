@@ -1,0 +1,2 @@
+"n_obs","n_rep","n_per_group","s2_fixed","s2_rep","s2_resid","sd_rep","sd_resid","ICC_rep","R2_marginal","R2_conditional","deltaR2_scale","deltaR2_bg","deltaR2_cc","singular_main","sat_status","sat_singular"
+3200,400,8,5.80871802863817,0.145087359114482,1.23674931991973,0.380903346158159,1.11209231627583,0.104996025446282,0.807826136478764,0.82800362834315,0.221393398729267,0.555915693508279,0.0305820549289006,FALSE,"fitted",FALSE

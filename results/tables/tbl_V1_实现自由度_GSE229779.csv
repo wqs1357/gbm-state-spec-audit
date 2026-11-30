@@ -1,0 +1,4 @@
+﻿dataset,implementation,n,accuracy,kappa
+"GSE231489 (1 PDX, 16102 cells)",official pipeline (global),16102,0.9908,0.9864
+"GSE229779 (6 patients, 33516 tumour cells)",global scale,33516,0.9356,0.9031
+"GSE229779 (6 patients, 33516 tumour cells)",per-patient scale,33516,0.8187,0.7242

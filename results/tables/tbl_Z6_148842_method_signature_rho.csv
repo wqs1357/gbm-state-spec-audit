@@ -1,0 +1,25 @@
+﻿method,set,rho
+singscore (rank),MES2,1.0
+singscore (rank),MES1,1.0
+singscore (rank),AC,1.0
+singscore (rank),OPC,1.0
+singscore (rank),NPC1,1.0
+singscore (rank),NPC2,1.0
+AUCell,MES2,0.5509
+AUCell,MES1,0.6851
+AUCell,AC,0.8327
+AUCell,OPC,0.8568
+AUCell,NPC1,0.8928
+AUCell,NPC2,0.8708
+ssGSEA,MES2,0.9919
+ssGSEA,MES1,0.993
+ssGSEA,AC,0.9969
+ssGSEA,OPC,0.9939
+ssGSEA,NPC1,0.984
+ssGSEA,NPC2,0.9927
+GSVA (kernel),MES2,0.9096
+GSVA (kernel),MES1,0.9089
+GSVA (kernel),AC,0.8858
+GSVA (kernel),OPC,0.572
+GSVA (kernel),NPC1,0.4849
+GSVA (kernel),NPC2,0.5527

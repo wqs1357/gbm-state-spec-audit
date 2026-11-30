@@ -1,0 +1,4 @@
+﻿method,n,kappa_vs_singscore,acc_vs_singscore,max_share_shift_pp,rho_min_six
+AUCell,8000,0.7436,0.8925,2.11,0.5509
+ssGSEA,8000,0.6687,0.8832,9.84,0.984
+GSVA (kernel),8000,0.2878,0.5139,38.91,0.4849

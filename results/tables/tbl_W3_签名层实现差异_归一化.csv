@@ -1,0 +1,6 @@
+﻿dataset,implementation,rho_between_implementations,state_separation,impl_shift,impl_shift_over_state_sep,shift_over_C_median
+GSE231489,A 标准(LogNorm+CC+全局scale),1.0,0.0393,0.0,0.0,0.0
+GSE231489,B SCTransform(+CC),0.9635,0.0393,0.0332,0.845,2.99
+GSE229779,C 全局scale,1.0,0.128,0.0,0.0,0.0
+GSE229779,D 分患者scale,0.9887,0.128,0.0121,0.094,1.08
+GSE229779,E 仅肿瘤scale,0.9983,0.128,0.0138,0.108,1.24

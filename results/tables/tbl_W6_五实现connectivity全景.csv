@@ -1,0 +1,10 @@
+"dataset","pair","rho","kendall","top10","mean_shift","shift_over_absmed","sign_flip"
+"GSE231489","A 标准 vs B SCTransform",0.7733,0.5807,"5/51",0.00451,0.406,0.211
+"GSE229779","C 全局scale vs D 分患者scale",0.9074,0.747,"6/51",0.00584,0.525,0.108
+"GSE229779","C 全局scale vs E 仅肿瘤scale",0.9724,0.8629,"8/51",0.00309,0.278,0.064
+"GSE229779","D 分患者scale vs E 仅肿瘤scale",0.9091,0.7438,"6/51",0.00549,0.494,0.113
+"GSE229779 vs official","C 全局scale (negated)",0.8218,NA,NA,NA,NA,NA
+"GSE229779 vs official","D 分患者scale (negated)",0.7924,NA,NA,NA,NA,NA
+"GSE229779 vs official","E 仅肿瘤scale (negated)",0.8222,NA,NA,NA,NA,NA
+"GSE231489 vs official","A (negated)",0.3642,NA,NA,NA,NA,NA
+"GSE231489 vs official","B (negated)",0.4368,NA,NA,NA,NA,NA

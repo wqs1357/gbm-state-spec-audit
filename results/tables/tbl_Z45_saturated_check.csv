@@ -1,0 +1,3 @@
+"model","n_per_group","status","singular","s2_rep","s2_resid","note"
+"TV ~ scale*bg*cc + (1|rep_id)",8,"fitted",FALSE,0.204029653578144,0.765210959384697,"fitted but intra-group df = 0 (8 obs vs 8 params); variance components not interpretable"
+"TV ~ scale+bg+cc + (1|rep_id)",8,"fitted",FALSE,0.145087359114482,1.23674931991973,"REML, lme4"

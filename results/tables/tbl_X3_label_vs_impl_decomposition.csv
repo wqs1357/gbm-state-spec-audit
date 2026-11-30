@@ -1,0 +1,6 @@
+"setting","rho","kendall","top10","mean_shift","max_shift","sign_flip"
+"label effect, A (own vs off)",0.99967,0.9888,10,1e-04,0.00049,0.0049
+"label effect, B (own vs off)",0.9592,0.84565,7,0.00166,0.01118,0.07843
+"impl effect, official labels",0.77326,0.5807,5,0.00451,0.01505,0.21078
+"impl effect, own labels",0.80422,0.60446,3,0.00441,0.01513,0.22549
+"end-to-end A vs B",0.80422,0.60446,3,0.00441,0.01513,0.22549

@@ -1,0 +1,4 @@
+﻿input,AC,MES,NPC,OPC,kappa_vs_ref,max_shift_pp,rho_min
+z + kcdf=none,9.54,38.88,44.26,7.32,0.198,37.09,0.4037
+z + kcdf=Gaussian,13.96,35.82,40.96,9.26,0.2624,38.21,0.4424
+singscore ref,14.01,74.02,7.16,4.81,1.0,0.0,1.0

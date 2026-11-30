@@ -1,0 +1,5 @@
+x <- readRDS("cache_231489/prep_231489.rds")
+df <- data.frame(cell = x$cells, S = x$S, G2M = x$G2M)
+write.csv(df, "repro/tbl_Z51_231489_ccscore.csv", row.names = FALSE)
+cat("written", nrow(df), "\n")
+cat("S range", range(df$S), "G2M range", range(df$G2M), "\n")

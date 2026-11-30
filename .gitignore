@@ -1,0 +1,20 @@
+# raw expression data are downloaded from GEO, never committed
+data/raw/
+*.rds
+*.h5ad
+*.h5
+*.mtx
+*.gz
+*.tar
+*.zip
+
+# intermediate caches that regenerate from code
+cache_*/
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+
+# office lock files
+~$*

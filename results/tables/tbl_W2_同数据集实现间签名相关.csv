@@ -1,0 +1,6 @@
+﻿dataset,impl_a,impl_b,n_entries,spearman_flatten,pearson_flatten,mean_abs_diff
+GSE231489,A 标准(LogNorm+CC回归+全局scale),B SCTransform(+CC回归),24,0.9635,0.9496,0.0332
+GSE229779,C 全局scale,D 分患者scale,24,0.9887,0.9943,0.0121
+GSE229779,C 全局scale,E 仅肿瘤scale,24,0.9983,0.9976,0.0138
+GSE229779,D 分患者scale,E 仅肿瘤scale,24,0.9861,0.9886,0.0175
+GSE148842,F 全局scale,G 分样本scale,24,0.9513,0.9808,0.0118

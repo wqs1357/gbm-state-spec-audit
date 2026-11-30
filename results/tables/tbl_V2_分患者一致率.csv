@@ -1,0 +1,13 @@
+﻿mode,patient,n,acc
+global,GBM21,1548,0.949
+global,GBM41,7927,0.8766
+global,GBM47,7187,0.966
+global,GBM49,8963,0.9521
+global,GBM51,5260,0.9367
+global,GBM53,2631,0.9631
+group,GBM21,1548,0.832
+group,GBM41,7927,0.7096
+group,GBM47,7187,0.9356
+group,GBM49,8963,0.8002
+group,GBM51,5260,0.826
+group,GBM53,2631,0.8685

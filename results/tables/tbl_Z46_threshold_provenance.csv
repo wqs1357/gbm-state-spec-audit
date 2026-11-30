@@ -1,0 +1,33 @@
+﻿anchor,item,value,unit,note
+A_sampling_noise,SD 中位,0.7291,pp,
+A_sampling_noise,SD 均值,0.8887,pp,
+A_sampling_noise,SD 最小,0.2993,pp,
+A_sampling_noise,SD 最大,1.6413,pp,
+A_sampling_noise,2 pp / SD 中位,2.743,倍,
+A_sampling_noise,2 pp / SD 均值,2.25,倍,
+A_sampling_noise,2 pp / 复本噪声,43.5,倍,
+A_sampling_noise,2 pp 相对 7 格 SD 的分位,100.0,% below,
+B_transmission,斜率(过原点),0.002001,rho/pp,
+B_transmission,斜率(10 pp),0.02001,rho/10pp,
+B_transmission,斜率(自由截距),0.001666,rho/pp,
+B_transmission,2 pp 折合 rho 损失,0.004002,rho,
+B_transmission,占官方|C|中位比例,36.05,%,
+B_transmission,吃掉 |C| 30% 所需 pp,1.66,pp,
+B_transmission,吃掉 |C| 50% 所需 pp,2.77,pp,
+C_permutation,跨样本占比SD[AC],13.38,pp,
+C_permutation,换1样本位移SD[AC],0.44,pp,
+C_permutation,跨样本占比SD[MES],18.35,pp,
+C_permutation,换1样本位移SD[MES],0.604,pp,
+C_permutation,跨样本占比SD[NPC],8.23,pp,
+C_permutation,换1样本位移SD[NPC],0.271,pp,
+C_permutation,跨样本占比SD[OPC],4.3,pp,
+C_permutation,换1样本位移SD[OPC],0.141,pp,
+C_permutation,达 2pp 需换样本数[AC],20.7,个,占 48%
+C_permutation,达 2pp 需换样本数[MES],11.0,个,占 26%
+C_permutation,达 2pp 需换样本数[NPC],54.6,个,占 127%
+C_permutation,达 2pp 需换样本数[OPC],200.3,个,占 466%
+D_severity,8 格 kappa 降幅最小,0.0979,kappa,global_all_none
+D_severity,8 格 kappa 降幅最大,0.3424,kappa,sample_detected_regress
+D_severity,全部格越过 0.05?,TRUE,,
+D_severity,TV 单变量预测 kappa 的 R2,0.445,,低 R2 = 两响应不可互推
+D_severity,TV 单变量残差最大,0.1279,kappa,sample_all_none

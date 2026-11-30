@@ -1,0 +1,4 @@
+"method","baseline","rho","kendall","top10","mean_shift","max_shift","sign_flip"
+"GSVA","singscore",0.92665,0.80064,5,0.00658,0.05809,0.03922
+"AUCell","singscore",0.97587,0.87791,7,0.00435,0.03754,0.04902
+"ssGSEA","singscore",0.97111,0.87434,6,0.00439,0.04894,0.04412

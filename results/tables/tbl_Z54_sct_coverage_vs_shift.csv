@@ -1,0 +1,7 @@
+﻿signature,state,vf_rate_pct,delta_pp,hit_vf,n_total
+NPC2,NPC,56.0,50.68,28,50
+NPC1,NPC,62.0,50.68,31,50
+OPC,OPC,64.0,4.75,32,50
+MES2,MES,86.0,-53.22,43,50
+AC,AC,87.2,-2.21,34,39
+MES1,MES,88.0,-53.22,44,50

@@ -1,0 +1,9 @@
+spec,scale,bg,cc,point,mean,sd,bias,lo,hi,raw_lo,raw_hi,p_gt2
+global_all_regress,global,all,regress,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+global_all_none,global,all,none,0.64,0.6811,0.2993,0.0411,-0.0034,1.0661,0.2139,1.2834,0.0
+global_detected_regress,global,detected,regress,4.2,4.2012,0.353,0.0012,3.4902,4.8835,3.5165,4.9098,100.0
+global_detected_none,global,detected,none,2.86,2.872,0.6011,0.012,1.5893,3.9602,1.7598,4.1307,94.0
+sample_all_regress,sample,all,regress,2.21,2.5662,1.1278,0.3562,-0.4477,3.812,0.608,4.8677,66.9
+sample_all_none,sample,all,none,0.77,1.4524,0.7291,0.6824,-1.6,1.184,0.356,3.14,22.05
+sample_detected_regress,sample,detected,regress,7.58,7.8323,1.6413,0.2523,4.1584,10.68,4.48,11.0016,99.95
+sample_detected_none,sample,detected,none,5.53,5.8351,1.4696,0.3051,2.4134,8.218,2.842,8.6466,99.55

@@ -1,0 +1,5 @@
+contrast,effect_148842_pp,effect_231489_pp,ratio,sign_agree,note
+bg（detected − all）,4.1,1.46,0.357,True,148842 取 16 观测全因子，231489 取 4 格
+cc（none − regress）,-1.08,0.56,0.522,False,
+bg × cc 交互,-0.61,-1.81,2.947,True,
+scale（sample − global）,2.06,,,,231489 未设分样本格，不可比
