@@ -1,0 +1,5 @@
+# Changes since manuscript revision v10
+
+The three additional series were reanalysed from deposited counts and metadata. The 14 checked output tables agree with the previous revision. Of 2,833,574 nonredundant label comparisons, none changed under the specified computing settings. Four of the fixed-background scores differed slightly across two nuclei, without changing their assignments. The additional single-thread within-nucleus sensitivity run changed 407 within-nucleus scores, 0 winners and 0 threshold decisions. Table S21 and the verification notes describe denominators, controls and the effect of numerical libraries. Supplementary Table S7 identifies a marker with no counts among sampled nuclei.
+
+The analysis archive includes code, a QC summary and file checksums for the three series. The historical cortical score files were checked internally. The public comparison uses cortical decisions and summary measures. The primary cohort and the external connectivity resource retain their previous scope. These are computational checks on the same observations.
