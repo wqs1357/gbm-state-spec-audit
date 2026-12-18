@@ -1,8 +1,10 @@
 # Auditing implementation choices in glioblastoma cell-state signature scoring: a multiverse analysis and reporting protocol
 
-## Revision v11
+## Archive update v11.1
 
-Use the file named Supplementary_Data_v11.zip for this revision. Look for the matching asset under [Releases](https://github.com/wqs1357/gbm-state-spec-audit/releases). The [earlier GBM archive](https://zenodo.org/records/24707959) documents v1.0.1. Neither that archive nor legacy outputs should be combined with the v11 estimates. See [revision history](CHANGELOG_v11.md).
+The analysis remains at v11. This release includes the [v11 reproducibility package](supplementary/Supplementary_Data_v11.zip) in the repository tree. If you downloaded a source archive from Zenodo, extract it first, then open `supplementary/Supplementary_Data_v11.zip`. The inner ZIP contains 113 files and is identical to the [original v11 release asset](https://github.com/wqs1357/gbm-state-spec-audit/releases/download/v11/Supplementary_Data_v11.zip) (42,740,049 bytes).
+
+The [v11 software snapshot](https://doi.org/10.5281/zenodo.25366979) predates the inclusion of the ZIP in the repository. For the changes to the analysis, see the [v11 revision history](CHANGELOG_v11.md). Keep outputs from [v1.0.1](https://zenodo.org/records/24707959) separate from the v11 estimates.
 
 SHA-256 of the analysis archive
 
@@ -37,8 +39,8 @@ The geo_reanalysis directory inside the analysis archive contains a separate gui
 
 ## License
 
-Code: MIT (see `LICENSE`). Derived data in `data/` and `results/` are released under CC BY 4.0, subject to the terms of the source GEO datasets.
+The code is licensed under MIT (see `LICENSE`). Derived data in `data/` and `results/` are released under CC BY 4.0, subject to the terms of the source GEO datasets. For reuse of derived matrices in the supplementary ZIP, consult the relevant source data terms and the README inside the package.
 
 ## Citation
 
-If you use this code, please cite the manuscript above and the archived release (DOI to be added at acceptance).
+Please cite the study and the DOI of the specific software release you used.

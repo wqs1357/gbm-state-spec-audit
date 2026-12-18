@@ -18,3 +18,6 @@ __pycache__/
 
 # office lock files
 ~$*
+
+# Archive only the reviewed v11 package.
+!/supplementary/Supplementary_Data_v11.zip

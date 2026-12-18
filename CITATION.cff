@@ -1,14 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the manuscript and the archived release."
-title: "A specification audit protocol for glioblastoma-state signature scoring"
-abstract: "Code and derived data for a specification (multiverse) audit of Neftel-signature state scoring in glioblastoma single-cell RNA-sequencing, traced through to drug connectivity."
+type: software
+title: "Auditing implementation choices in glioblastoma cell-state signature scoring: a multiverse analysis and reporting protocol"
+abstract: "Software for assessing how analytical choices affect cell-state assignments and composition estimates in single-cell data. The v11.1 source archive includes the unchanged v11 supplementary package, verification scripts and derived results."
 authors:
   - family-names: Wang
     given-names: Qingsong
     affiliation: "Institute of Traditional Chinese Medicine, Jinan University, Guangzhou 510632, China"
-    orcid: ""
-version: 1.0.0
-date-released: "2026-11-30"
+version: "v11.1"
 license: MIT
 repository-code: "https://github.com/wqs1357/gbm-state-spec-audit"
 keywords:
